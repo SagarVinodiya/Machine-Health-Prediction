@@ -1,0 +1,5 @@
+Model,True Negative,False Positive,False Negative,True Positive
+Random Forest,1932,7,25,36
+SVM,1936,3,43,18
+Logistic Regression,1930,9,45,16
+K-Nearest Neighbors,1935,4,38,23
